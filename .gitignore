@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+service-account*.json
+*.env
+.env.*
+
+*service-account*.json
+.pytest_cache/
